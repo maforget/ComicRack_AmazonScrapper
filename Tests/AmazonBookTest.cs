@@ -189,7 +189,7 @@ namespace Tests
             var book = link.ScrapeData();
 
             Assert.AreEqual("We Ride Titans #1", book.Title);
-            Assert.AreEqual("Kaiju hit hard. Family hits harder.\r\rTrying to keep your family from imploding is a tall order. Kit Hobbs is about to find out it's an even taller order when that family has been piloting the Titan that protects New Hyperion from kaiju for generations. Between a spiraling brother, a powder keg of a father, and a whole bunch of twenty-story monsters, she's got her work cut out for her.", book.Summary);
+            Assert.AreEqual("Kaiju hit hard. Family hits harder.\r\n\r\nTrying to keep your family from imploding is a tall order. Kit Hobbs is about to find out it's an even taller order when that family has been piloting the Titan that protects New Hyperion from kaiju for generations. Between a spiraling brother, a powder keg of a father, and a whole bunch of twenty-story monsters, she's got her work cut out for her.", book.Summary);
             Assert.AreEqual("Scraped metadata from Amazon [B09MSR9FW4].", book.Notes);
             Assert.AreEqual("We Ride Titans", book.Series);
             Assert.AreEqual("1", book.Number);
@@ -213,7 +213,7 @@ namespace Tests
             var book = link.ScrapeData();
 
             Assert.AreEqual("I Hate Fairyland Vol. 6", book.Title);
-            Assert.AreEqual("Death by a thousand Gerts! King Cloudeus is determined to finish what his sister Queen Cloudia never could: kick Gert out of Fairyland FOR GOOD! And the only way to do that is have every Gert who ever lived battle each other to the death. Who said there's only so many Gerts to go around?! They clearly haven't read this comic. OG Gert returns to find the last key to escape, but is it too late, and will she become a Lifetime Citizen of Fairyland? Eisner Award-winning writer SKOTTIE YOUNG (MIDDLEWEST, TWIG, THE ME YOU LOVE IN THE DARK) and artist BRETT BEAN (Marvel’s Rocket and Groot) are back in the triumphant return to I HATE FAIRYLAND! \r\rCollects I HATE FAIRYLAND (2022) #6-10", book.Summary);
+            Assert.AreEqual("Death by a thousand Gerts! King Cloudeus is determined to finish what his sister Queen Cloudia never could: kick Gert out of Fairyland FOR GOOD! And the only way to do that is have every Gert who ever lived battle each other to the death. Who said there's only so many Gerts to go around?! They clearly haven't read this comic. OG Gert returns to find the last key to escape, but is it too late, and will she become a Lifetime Citizen of Fairyland? Eisner Award-winning writer SKOTTIE YOUNG (MIDDLEWEST, TWIG, THE ME YOU LOVE IN THE DARK) and artist BRETT BEAN (Marvel’s Rocket and Groot) are back in the triumphant return to I HATE FAIRYLAND! \r\n\r\nCollects I HATE FAIRYLAND (2022) #6-10", book.Summary);
             Assert.AreEqual("Scraped metadata from Amazon [B0CQLL8R8H].", book.Notes);
             Assert.AreEqual("I Hate Fairyland", book.Series);
             Assert.AreEqual("6", book.Number);
