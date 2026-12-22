@@ -22,7 +22,7 @@ namespace AmazonScrapper.Data.Parser.Page
         {
             var buyOneClick = Node.SelectNodes(".//form[@id='buyOneClick']//input[@name='displayedPrice']/@value")?.FirstOrDefault()?.Attributes["value"];
             var digital_bulk_form = Node.SelectNodes(".//form[@class='digital-bulk-form']//input[@name='displayedPrice']/@value")?.FirstOrDefault()?.Attributes["value"];
-            var slot_price = Node.SelectNodes("//span[@class='slot-price']//text()").Where(x => !string.IsNullOrEmpty(x.InnerText.Trim())).FirstOrDefault().InnerText.Trim();
+            var slot_price = Node.SelectNodes("//span[@class='slot-price']//text()")?.Where(x => !string.IsNullOrEmpty(x.InnerText.Trim())).FirstOrDefault().InnerText.Trim();
             var displayedPrice = digital_bulk_form ?? buyOneClick;
 
             if (displayedPrice == null && string.IsNullOrEmpty(slot_price))
